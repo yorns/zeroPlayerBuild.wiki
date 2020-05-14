@@ -1,4 +1,8 @@
 Welcome to the zeroPlayerBuild wiki!
 
-Here you can find some internal information about the system.
 
+## ideas how to use the player
+
+![](https://github.com/yorns/images/blob/master/aufbau1.jpg)
+
+![](https://github.com/yorns/images/blob/master/aufbau2.jpg)
