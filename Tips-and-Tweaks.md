@@ -54,6 +54,8 @@ gparted
 ```
 resize the ext3 partition (left click)
 
+on the first image start, the partition might be checked by the system with **fsck**
+
 Tip: do not forget to start the process (green checkmark)
 
 ![](https://github.com/yorns/images/blob/master/gparted_3.png)
