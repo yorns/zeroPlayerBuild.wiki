@@ -53,4 +53,4 @@ gparted
 ```
 resize the ext3 partition (left click)
 
-Tip: do not vfrget to start the process (green checkmark)
+Tip: do not forget to start the process (green checkmark)
