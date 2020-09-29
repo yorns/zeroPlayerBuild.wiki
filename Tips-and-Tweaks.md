@@ -17,8 +17,6 @@ repo sync
 bitbake zero-image
 ```
 
-![](https://github.com/yorns/images/blob/master/gparted_3.png)
-
 voila!
 
 # Compile for a different Raspberry Version than Pi Zero
@@ -57,3 +55,5 @@ gparted
 resize the ext3 partition (left click)
 
 Tip: do not forget to start the process (green checkmark)
+
+![](https://github.com/yorns/images/blob/master/gparted_3.png)
