@@ -1,4 +1,4 @@
-# Reenter a repository
+# Reenter a docker repository
 
 In case, there is a docker image available (created befor) and the workdir is available as well.
 
