@@ -41,3 +41,16 @@ bitbake zero-image
 DONE!
 
 Hint: The image is now available under a different link!
+
+# Resize root file system to sd card maximum (linux)
+
+easiest way is to use gparted
+
+starting gparted
+```
+sudo su
+gparted
+```
+resize the ext3 partition (left click)
+
+Tip: do not vorget to start the process (green checkmark)
