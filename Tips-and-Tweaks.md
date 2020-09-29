@@ -16,6 +16,9 @@ repo sync
 . setup-environment
 bitbake zero-image
 ```
+
+![](https://github.com/yorns/images/blob/master/gparted_3.png)
+
 voila!
 
 # Compile for a different Raspberry Version than Pi Zero
