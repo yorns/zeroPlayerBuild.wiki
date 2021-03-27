@@ -45,6 +45,47 @@ if you type in some part of the name in the search field (or use the asterisk / 
 
 The whole system is based on id3 information. So they must be in place. So if you want to correct this, use some common tools to edit the id3 tags of your audio files (e.g. [Easytag](https://sourceforge.net/projects/easytag/) what comes with ubuntu)
 
+## configure to use caching for faster startup
+
+In case, your library grows bigger, reading all id3 and cover information can take long (remember, you are working on a sd card). So it would be a good idea to enable some caching.
+
+You can printout the current configuration by
+
+```
+ssh root@192.168.0.1 'cat /etc/audioserver.json'
+```
+
+In case caching is disabled
+
+```
+	"EnableCache": false,
+```
+
+login and enable it! Hope you know the vi editor!
+
+```
+ssh root@192.168.0.1
+vi /etc/audioserver.json
+systemctl restart audioserver
+exit
+```
+
+After that, the cache is created. So the directory should look something like that:
+```
+ssh root@192.168.0.1 'ls /var/audioserver/cache/'
+1325089372.cache
+cover_cache.json
+id3_cache_0.json
+
+```
+
+**Note**: If you think, your cache is screwed up (e.g. you changed the id3 tags), please just remove all files within the cache directory and restart the audioserver.
+
+```
+ssh root@192.168.0.1 'rm -rf /var/audioserver/cache/*'
+ssh root@192.168.0.1 'sync && systemctl restart audioserver'
+```
+
 ## Any more questions?
 
 contact me!
