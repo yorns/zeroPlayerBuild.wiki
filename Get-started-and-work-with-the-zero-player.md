@@ -1,5 +1,3 @@
-Welcome to the zeroPlayerBuild wiki!
-
 ## First start
 
 So, you have the raspberry pi (zero) image on your sd card and start the module.
